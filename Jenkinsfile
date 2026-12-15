@@ -11,7 +11,7 @@ pipeline {
             steps { checkout scm }
         }
         stage('Run App') {
-            steps { bat 'C:/Users/ashis/AppData/Local/Programs/Python/Python312/python.exe app.py' }
+            steps { bat 'C:\Users\STUDENT\AppData\Local\Programs\Python\Python313\python.exe app.py' }
         }
         stage('Build Image') {
             steps { bat "docker build -t ${IMAGE} ." }
