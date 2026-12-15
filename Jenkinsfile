@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         IMAGE = "localhost:5000/abh-app:${BUILD_NUMBER}"
-        PATH = "C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe;${env.PATH}"
+        PATH = "C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe"
     }
 
     stages {
